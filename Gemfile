@@ -59,7 +59,7 @@ group :development, :test do
   gem "rubocop-rails-omakase", require: false
 
   # Ruby styling [https://github.com/rubocop/rubocop/]
-  gem "rubocop", "~> 1.88"
+  gem "rubocop", "~> 1.89"
   gem "rubocop-rspec", "~> 3.10"
 
   gem "factory_bot_rails"
